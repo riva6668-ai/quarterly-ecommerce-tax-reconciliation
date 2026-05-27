@@ -1,0 +1,24 @@
+# Raw platform exports and working financial files
+*.xlsx
+*.xls
+*.xlsm
+*.csv
+*.tsv
+*.pdf
+
+# OCR and extraction artifacts
+*.json
+*.jpg
+*.jpeg
+*.png
+*.webp
+out/
+outputs/
+.codex_spreadsheet_inspect/
+
+# Local/editor files
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+~$*
